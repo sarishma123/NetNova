@@ -6,7 +6,7 @@ Instead of just staring at blocks of text, you can actually interact with the co
 
 ---
 
-## 📖 Why I'm Building This:
+##  Why I'm Building This:
 
 Let's face it: learning networking is usually pretty tough because most textbooks just make you memorize endless definitions. 
 
@@ -19,7 +19,7 @@ I wanted to change that. I'm building this platform as a personal project to wra
 
 ## ✨ Features (doing & Coming Soon)
 
-* 🎨 **Modern Interface:** A clean, dark-themed responsive homepage.
+*  **Modern Interface:** A clean, dark-themed responsive homepage.
 * 🗺️ **Learning Roadmap:** A clear step-by-step path for absolute beginners.
 * 🔢 **IP Tools:** An interactive Class Finder and a Public vs. Private IP checker.
 * 📦 **Packet Journey:** A visual simulation showing exactly how data travels.
