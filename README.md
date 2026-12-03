@@ -17,7 +17,7 @@ I wanted to change that. I'm building this platform as a personal project to wra
 
 ---
 
-## ✨ Features (doing & Coming Soon)
+##  Features (doing & Coming Soon)
 
 *  **Modern Interface:** A clean, dark-themed responsive homepage.
 * 🗺️ **Learning Roadmap:** A clear step-by-step path for absolute beginners.
