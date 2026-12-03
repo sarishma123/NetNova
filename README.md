@@ -1,4 +1,4 @@
-# 🌐 NetNova
+#  NetNova
 
 Hey! Welcome to NetNova. This is an interactive web app I'm building to help beginners finally understand computer networking without getting bored to death by dry theory. 
 
